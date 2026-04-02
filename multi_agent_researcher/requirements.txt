@@ -1,0 +1,5 @@
+agno>=2.2.10
+google-generativeai>=0.8.0
+duckduckgo-search>=6.0.0
+newspaper4k>=0.9.3
+streamlit>=1.30.0
